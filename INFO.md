@@ -706,5 +706,67 @@ File: src/trpc/client.tsx
 
 File: trpc/server.tsx
 
-Current: 1:21:33
+## 4 - Authentication
+
+```
+[https://www.youtube.com/watch?v=ED2H_y6dmC8&t=5721s]
+[https://cwa.run/node-auth]
+[https://better-auth.com/docs/installation]
+```
+
+### 4.1 - Install the Package
+
+```
+[https://better-auth.com/docs/installation#install-the-package]
+
+npm install better-auth@1.7.12 --legacy-peer-deps
+```
+
+### 4.2 - Set Environment Variables
+
+```
+[https://better-auth.com/docs/installation#set-environment-variables]
+
+1. Secret Key 
+File: .env
+BETTER_AUTH_SECRET="Tl68cJistnDJlScRq4R1lG1ULIJnenmS"
+
+2. Set Base URL
+File: .env
+BETTER_AUTH_URL="http://localhost:3000"
+```
+
+### 4.3 - Create A Better Auth Instance
+
+```
+[https://better-auth.com/docs/installation#create-a-better-auth-instance]
+
+File: src/lib/auth.ts
+```
+
+### 4.4 - Configure Database
+
+```
+[https://better-auth.com/docs/installation#configure-database]
+
+File: src/lib/auth.ts
+```
+
+### 4.5 - Create Database Tables
+
+```
+[https://better-auth.com/docs/installation]
+
+Generate
+npx @better-auth/cli generate
+
+Migrate
+npx prisma migrate dev
+
+Delete all tables
+npx prisma migrate reset
+
+Check
+prisma studio
+```
 
