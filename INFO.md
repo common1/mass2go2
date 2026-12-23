@@ -795,7 +795,7 @@ npm run dev
 npx inngest-cli@1.12.1 dev
 ```
 
-## 6.0 Adjust schema.prisma
+### 6.0 Adjust schema.prisma
 
 ```
 npx prisma migrate dev
@@ -835,7 +835,7 @@ Prisma schema loaded from prisma/schema.prisma.
 ✔ Generated Prisma Client (7.10.1) to ./src/generated/prisma in 249ms
 ```
 
-## 6.1 Install Inngest
+### 6.1 Install Inngest
 
 ```
 [https://www.inngest.com/docs/getting-started/nextjs-quick-start#1-install-inngest]
@@ -843,7 +843,7 @@ Prisma schema loaded from prisma/schema.prisma.
 npm install inngest@3.44.1
 ```
 
-## 6.2 Run the Inngest Dev Server
+### 6.2 Run the Inngest Dev Server
 
 ```
 [https://www.inngest.com/docs/getting-started/nextjs-quick-start#2-run-the-inngest-dev-server]
@@ -851,7 +851,7 @@ npm install inngest@3.44.1
 npx inngest-cli@1.12.1 dev
 ```
 
-## 6.3 Create an Inngest client
+### 6.3 Create an Inngest client
 
 ```
 [https://www.inngest.com/docs/getting-started/nextjs-quick-start#3-create-an-inngest-client]
@@ -878,7 +878,7 @@ export const { GET, POST, PUT } = serve({
 });
 ```
 
-## 6.4. Write your first Inngest function
+### 6.4. Write your first Inngest function
 
 ```
 [https://www.inngest.com/docs/getting-started/nextjs-quick-start#4-write-your-first-function]
@@ -898,7 +898,7 @@ export const helloWorld = inngest.createFunction(
 );
 ```
 
-## 6.5 Trigger your function
+### 6.5 Trigger your function
 
 ```
 [https://www.inngest.com/docs/getting-started/nextjs-quick-start#5-trigger-your-function]
@@ -915,4 +915,29 @@ From your app
 [https://www.inngest.com/docs/getting-started/nextjs-quick-start#from-your-app]
 
 File: src/trpc/routers/_app.ts
+```
+
+## 7 - AI Providers
+
+```
+[https://www.youtube.com/watch?v=ED2H_y6dmC8&t=12489s]
+[https://cwa.run/ai-sdk]
+[https://ai-sdk.dev/providers/ai-sdk-providers/google]
+[https://aistudio.google.com/api-keys]
+[https://cwa.run/google-ai]
+```
+
+```
+<!-- npm install ai@5.0.60 -->
+npm install ai@7.0.179
+
+Free
+<!-- npm install @ai-sdk/google@2.0.17 -->
+npm install @ai-sdk/google@4.0.124
+
+Payed
+<!-- npm install @ai-sdk/openai@4.0.103 -->
+npm install @ai-sdk/openai@4.0.122
+<!-- npm install @ai-sdk/anthropic@4.0.89 -->
+npm install @ai-sdk/anthropic@4.0.107
 ```
